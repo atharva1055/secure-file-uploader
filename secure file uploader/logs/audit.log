@@ -1,0 +1,200 @@
+2026-06-05 12:19:49,707 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-05 12:19:49,707 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-05 12:19:49,709 - INFO -  * Restarting with stat
+2026-06-05 12:19:50,505 - WARNING -  * Debugger is active!
+2026-06-05 12:19:50,516 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:20:05,540 - INFO - 127.0.0.1 - - [05/Jun/2026 12:20:05] "GET / HTTP/1.1" 200 -
+2026-06-05 12:20:25,766 - INFO - File uploaded: 06731627160001M.pdf
+2026-06-05 12:20:25,768 - INFO - 127.0.0.1 - - [05/Jun/2026 12:20:25] "POST /upload HTTP/1.1" 200 -
+2026-06-05 12:22:08,578 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-05 12:22:08,794 - INFO -  * Restarting with stat
+2026-06-05 12:22:09,676 - WARNING -  * Debugger is active!
+2026-06-05 12:22:09,684 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:22:11,778 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-05 12:22:11,911 - INFO -  * Restarting with stat
+2026-06-05 12:22:12,848 - WARNING -  * Debugger is active!
+2026-06-05 12:22:12,855 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:32:36,632 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-05 12:32:36,632 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-05 12:32:36,634 - INFO -  * Restarting with stat
+2026-06-05 12:32:37,546 - WARNING -  * Debugger is active!
+2026-06-05 12:32:37,552 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:32:42,753 - INFO - 127.0.0.1 - - [05/Jun/2026 12:32:42] "GET / HTTP/1.1" 200 -
+2026-06-05 12:32:49,297 - INFO - SHA256: ddab8df77ee379ad9956efa9f7aa067ff99e2dd965c0c3cabbbdd0a1342c3b88
+2026-06-05 12:32:49,298 - INFO - UPLOAD_SUCCESS | File= ics_certi.pdf
+2026-06-05 12:32:49,301 - INFO - 127.0.0.1 - - [05/Jun/2026 12:32:49] "POST /upload HTTP/1.1" 200 -
+2026-06-05 12:34:44,937 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-05 12:34:45,070 - INFO -  * Restarting with stat
+2026-06-05 12:39:44,006 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-05 12:39:44,007 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-05 12:39:44,008 - INFO -  * Restarting with stat
+2026-06-05 12:39:44,557 - WARNING -  * Debugger is active!
+2026-06-05 12:39:44,561 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:39:54,779 - INFO - 127.0.0.1 - - [05/Jun/2026 12:39:54] "GET / HTTP/1.1" 200 -
+2026-06-05 12:40:01,151 - INFO - UPLOAD_SUCCESS | File=pq.jpg | SHA256=4c6a66bb58da96f924fada25b2ffcbddcc5fa2a8b34a5595af2c23b22dfbf651
+2026-06-05 12:40:01,152 - INFO - 127.0.0.1 - - [05/Jun/2026 12:40:01] "POST /upload HTTP/1.1" 200 -
+2026-06-05 12:47:00,393 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-05 12:47:00,537 - INFO -  * Restarting with stat
+2026-06-05 12:47:01,038 - WARNING -  * Debugger is active!
+2026-06-05 12:47:01,043 - INFO -  * Debugger PIN: 122-899-247
+2026-06-05 12:47:03,082 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-05 12:47:03,214 - INFO -  * Restarting with stat
+2026-06-05 12:47:03,770 - WARNING -  * Debugger is active!
+2026-06-05 12:47:03,780 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:31:05,247 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 10:31:05,258 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 10:31:05,260 - INFO -  * Restarting with stat
+2026-06-08 10:31:05,876 - WARNING -  * Debugger is active!
+2026-06-08 10:31:05,883 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:31:28,229 - INFO - 127.0.0.1 - - [08/Jun/2026 10:31:28] "GET / HTTP/1.1" 200 -
+2026-06-08 10:31:28,615 - INFO - 127.0.0.1 - - [08/Jun/2026 10:31:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-06-08 10:31:37,850 - ERROR - YARA_ERROR | (2, 'No such file or directory')
+2026-06-08 10:31:37,850 - INFO - UPLOAD_SUCCESS | File=test.txt | SHA256=0c6a606c63153db195c376a9d8d34cd854e88fe69f90dd45c072c300dad3e983
+2026-06-08 10:31:37,851 - INFO - 127.0.0.1 - - [08/Jun/2026 10:31:37] "POST /upload HTTP/1.1" 200 -
+2026-06-08 10:34:17,845 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 10:34:18,027 - INFO -  * Restarting with stat
+2026-06-08 10:34:18,545 - WARNING -  * Debugger is active!
+2026-06-08 10:34:18,561 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:34:27,703 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 10:34:27,825 - INFO -  * Restarting with stat
+2026-06-08 10:35:05,019 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 10:35:05,019 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 10:35:05,020 - INFO -  * Restarting with stat
+2026-06-08 10:35:05,806 - WARNING -  * Debugger is active!
+2026-06-08 10:35:05,829 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:35:12,765 - INFO - 127.0.0.1 - - [08/Jun/2026 10:35:12] "GET / HTTP/1.1" 200 -
+2026-06-08 10:35:22,953 - ERROR - YARA_ERROR | (2, 'No such file or directory')
+2026-06-08 10:35:22,954 - INFO - UPLOAD_SUCCESS | File=test.txt | SHA256=0c6a606c63153db195c376a9d8d34cd854e88fe69f90dd45c072c300dad3e983
+2026-06-08 10:35:22,955 - INFO - 127.0.0.1 - - [08/Jun/2026 10:35:22] "POST /upload HTTP/1.1" 200 -
+2026-06-08 10:37:11,820 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 10:37:11,916 - INFO -  * Restarting with stat
+2026-06-08 10:37:12,399 - WARNING -  * Debugger is active!
+2026-06-08 10:37:12,406 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:37:26,427 - WARNING - YARA_DETECTION | File=test.txt | Rules=[SuspiciousStrings]
+2026-06-08 10:37:26,428 - INFO - 127.0.0.1 - - [08/Jun/2026 10:37:26] "POST /upload HTTP/1.1" 200 -
+2026-06-08 10:57:02,276 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 10:57:02,276 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 10:57:02,280 - INFO -  * Restarting with stat
+2026-06-08 10:57:02,629 - WARNING -  * Debugger is active!
+2026-06-08 10:57:02,633 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 10:57:07,231 - INFO - 127.0.0.1 - - [08/Jun/2026 10:57:07] "GET / HTTP/1.1" 200 -
+2026-06-08 11:03:47,921 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:03:47,998 - INFO -  * Restarting with stat
+2026-06-08 11:03:48,673 - WARNING -  * Debugger is active!
+2026-06-08 11:03:48,678 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:04:17,861 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:04:17,918 - INFO -  * Restarting with stat
+2026-06-08 11:04:18,324 - WARNING -  * Debugger is active!
+2026-06-08 11:04:18,328 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:04:50,535 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:04:50,655 - INFO -  * Restarting with stat
+2026-06-08 11:04:51,242 - WARNING -  * Debugger is active!
+2026-06-08 11:04:51,247 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:04:52,265 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:04:52,327 - INFO -  * Restarting with stat
+2026-06-08 11:04:52,935 - WARNING -  * Debugger is active!
+2026-06-08 11:04:52,939 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:05:02,056 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:05:02,108 - INFO -  * Restarting with stat
+2026-06-08 11:05:02,489 - WARNING -  * Debugger is active!
+2026-06-08 11:05:02,493 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:05:03,539 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:05:03,614 - INFO -  * Restarting with stat
+2026-06-08 11:05:04,016 - WARNING -  * Debugger is active!
+2026-06-08 11:05:04,024 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:05:13,090 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:05:13,192 - INFO -  * Restarting with stat
+2026-06-08 11:05:13,739 - WARNING -  * Debugger is active!
+2026-06-08 11:05:13,742 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:05:16,783 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:05:16,921 - INFO -  * Restarting with stat
+2026-06-08 11:05:17,474 - WARNING -  * Debugger is active!
+2026-06-08 11:05:17,481 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:05:19,506 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:05:19,568 - INFO -  * Restarting with stat
+2026-06-08 11:05:20,212 - WARNING -  * Debugger is active!
+2026-06-08 11:05:20,218 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:14,541 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:14,648 - INFO -  * Restarting with stat
+2026-06-08 11:06:15,139 - WARNING -  * Debugger is active!
+2026-06-08 11:06:15,143 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:21,186 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:21,261 - INFO -  * Restarting with stat
+2026-06-08 11:06:21,666 - WARNING -  * Debugger is active!
+2026-06-08 11:06:21,670 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:23,689 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:23,752 - INFO -  * Restarting with stat
+2026-06-08 11:06:24,151 - WARNING -  * Debugger is active!
+2026-06-08 11:06:24,155 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:26,245 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:26,312 - INFO -  * Restarting with stat
+2026-06-08 11:06:26,725 - WARNING -  * Debugger is active!
+2026-06-08 11:06:26,729 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:27,776 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:27,890 - INFO -  * Restarting with stat
+2026-06-08 11:06:28,337 - WARNING -  * Debugger is active!
+2026-06-08 11:06:28,341 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:36,391 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:36,459 - INFO -  * Restarting with stat
+2026-06-08 11:06:37,107 - WARNING -  * Debugger is active!
+2026-06-08 11:06:37,118 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:38,184 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:38,297 - INFO -  * Restarting with stat
+2026-06-08 11:06:38,801 - WARNING -  * Debugger is active!
+2026-06-08 11:06:38,805 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:46,877 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:46,933 - INFO -  * Restarting with stat
+2026-06-08 11:06:47,386 - WARNING -  * Debugger is active!
+2026-06-08 11:06:47,390 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:06:48,411 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 11:06:48,492 - INFO -  * Restarting with stat
+2026-06-08 11:06:49,214 - WARNING -  * Debugger is active!
+2026-06-08 11:06:49,221 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:27:57,197 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 11:27:57,197 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 11:27:57,199 - INFO -  * Restarting with stat
+2026-06-08 11:27:57,703 - WARNING -  * Debugger is active!
+2026-06-08 11:27:57,709 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 11:28:05,557 - INFO - 127.0.0.1 - - [08/Jun/2026 11:28:05] "GET / HTTP/1.1" 200 -
+2026-06-08 11:28:06,563 - INFO - 127.0.0.1 - - [08/Jun/2026 11:28:06] "GET / HTTP/1.1" 200 -
+2026-06-08 11:28:07,338 - INFO - 127.0.0.1 - - [08/Jun/2026 11:28:07] "GET / HTTP/1.1" 200 -
+2026-06-08 11:29:38,847 - WARNING - YARA_DETECTION | File=test.txt | Rules=['SuspiciousStrings']
+2026-06-08 11:29:38,861 - INFO - 127.0.0.1 - - [08/Jun/2026 11:29:38] "[35m[1mPOST /upload HTTP/1.1[0m" 500 -
+2026-06-08 11:29:38,977 - INFO - 127.0.0.1 - - [08/Jun/2026 11:29:38] "GET /upload?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-06-08 11:29:38,979 - INFO - 127.0.0.1 - - [08/Jun/2026 11:29:38] "GET /upload?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-06-08 11:29:39,027 - INFO - 127.0.0.1 - - [08/Jun/2026 11:29:39] "GET /upload?__debugger__=yes&cmd=resource&f=console.png&s=NbwWNORaWp7NmZ09OFIp HTTP/1.1" 200 -
+2026-06-08 11:29:39,045 - INFO - 127.0.0.1 - - [08/Jun/2026 11:29:39] "GET /upload?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-06-08 11:30:02,694 - INFO - UPLOAD_SUCCESS | File=lin_zoom_in.png | SHA256=4b6183bca762a483ad847602ac545c8fe283eeb2b1ee80ee529404642c7d374f
+2026-06-08 11:30:02,695 - INFO - VT_RESULT | File=lin_zoom_in.png | Result=NOT_FOUND
+2026-06-08 11:30:02,696 - INFO - 127.0.0.1 - - [08/Jun/2026 11:30:02] "POST /upload HTTP/1.1" 200 -
+2026-06-08 12:44:40,709 - INFO - 127.0.0.1 - - [08/Jun/2026 12:44:40] "GET / HTTP/1.1" 200 -
+2026-06-08 12:44:57,397 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 12:44:57,398 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 12:44:57,400 - INFO -  * Restarting with stat
+2026-06-08 12:44:58,103 - WARNING -  * Debugger is active!
+2026-06-08 12:44:58,111 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 12:48:12,498 - WARNING - VT_DETECTION | File=c53234d2ef889d51d4933d1a2c6ed5f372858960199823dacf60ed8abedb9282.docx | Detections=34
+2026-06-08 12:48:12,510 - WARNING - FILE_QUARANTINED | File=c53234d2ef889d51d4933d1a2c6ed5f372858960199823dacf60ed8abedb9282.docx | 
+2026-06-08 12:48:12,512 - INFO - 127.0.0.1 - - [08/Jun/2026 12:48:12] "POST /upload HTTP/1.1" 200 -
+2026-06-08 12:58:16,167 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-08 12:58:16,342 - INFO -  * Restarting with stat
+2026-06-08 13:16:43,075 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-08 13:16:43,075 - INFO - [33mPress CTRL+C to quit[0m
+2026-06-08 13:16:43,078 - INFO -  * Restarting with stat
+2026-06-08 13:16:43,842 - WARNING -  * Debugger is active!
+2026-06-08 13:16:43,849 - INFO -  * Debugger PIN: 122-899-247
+2026-06-08 13:16:55,595 - INFO - 127.0.0.1 - - [08/Jun/2026 13:16:55] "GET / HTTP/1.1" 200 -
+2026-06-08 13:17:26,286 - INFO - UPLOAD_SUCCESS | File=AvalokanFormB212687.pdf | SHA256=0e86b84881c7e3595652a05d620ab9937821ba5c00da6879b20bca8c9ca1ddde
+2026-06-08 13:17:26,286 - INFO - VT_RESULT | File=AvalokanFormB212687.pdf | Result=NOT_FOUND
+2026-06-08 13:17:26,368 - INFO - 127.0.0.1 - - [08/Jun/2026 13:17:26] "POST /upload HTTP/1.1" 200 -
+2026-06-10 10:57:24,079 - INFO -  * Detected change in 'e:\\secure file uploader\\app.py', reloading
+2026-06-10 10:57:24,461 - INFO -  * Restarting with stat
